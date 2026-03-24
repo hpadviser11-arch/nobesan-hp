@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>無料AI診断・お問い合わせ | のべさん GEO × HP コンサルタント</title>
+<meta name="description" content="工務店・飲食店向け無料AI診断のお申し込みフォーム。現在のHPがAIにどう見えているかを3日以内にレポートでお届けします。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=Noto+Sans+JP:wght@400;500;700;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="t-overlay"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header" id="sh">
+  <div class="wrap">
+    <div class="header-in">
+      <a href="index.html" class="logo">HP × GEO <span class="logo-chip">AI対応</span></a>
+      <nav class="nav">
+        <a href="service.html">サービス・料金</a>
+        <a href="about.html">実績・担当者</a>
+        <a href="contact.html" class="active">FAQ</a>
+        <a href="contact.html" class="nav-cta">無料AI診断</a>
+      </nav>
+      <button class="ham" onclick="toggleNav()" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════ PAGE HERO ═══════════ -->
+<div class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb">
+      <a href="index.html">TOP</a> <span>›</span> FAQ・お問い合わせ
+    </div>
+    <h1>無料AI診断・お問い合わせ</h1>
+    <p>まずは無料AI診断からご相談ください。3日以内に現状レポートをお届けします。</p>
+  </div>
+</div>
+
+<!-- ═══════════ FAQ ═══════════ -->
+<section class="sec sec--alt" id="faq">
+  <div class="wrap--sm">
+    <div class="label center" style="justify-content:center">FAQ</div>
+    <h2 class="h2 center">よくある質問</h2>
+    <div class="faq-list">
+      <div class="faq" onclick="toggleFaq(this)">
+        <div class="faq-q"><div class="fq-q">Q</div><div class="fq-t">今HPはある。全面リニューアルが必要ですか？</div><div class="fq-tog">+</div></div>
+        <div class="faq-a">必ずしも全面リニューアルは必要ありません。「GEO診断パック（30,000円）」で現状を確認してから判断できます。既存HPにSchema.orgを追加するだけで大きく改善できるケースも多くあります。診断後にやるかどうかをゆっくりご判断ください。</div>
+      </div>
+      <div class="faq" onclick="toggleFaq(this)">
+        <div class="faq-q"><div class="fq-q">Q</div><div class="fq-t">工務店・飲食店に特化しているのはなぜですか？</div><div class="fq-tog">+</div></div>
+        <div class="faq-a">業種によって「AIに推薦される条件」が根本的に異なるためです。工務店なら「HomeAndConstructionBusiness Schema＋施工事例の構造化＋対応エリアFAQ化」、飲食店なら「Restaurant Schema＋メニュー・コース情報＋予約方法FAQ化」が必要です。2業種に絞ることで、より深い実装品質を実現しています。</div>
+      </div>
+      <div class="faq" onclick="toggleFaq(this)">
+        <div class="faq-q"><div class="fq-q">Q</div><div class="fq-t">効果はいつ頃から出ますか？</div><div class="fq-tog">+</div></div>
+        <div class="faq-a">施策別の目安です。<br>・Schema.org実装 → Googleリッチリザルト反映：2〜4週間<br>・GBP完全整備 → Googleマップ反映：1〜2週間<br>・ChatGPT・Perplexity推薦開始：1〜3ヶ月<br>・AIスコア安定：3〜6ヶ月<br>毎月スコアをレポートするので、数値で進捗が確認できます。</div>
+      </div>
+      <div class="faq" onclick="toggleFaq(this)">
+        <div class="faq-q"><div class="fq-q">Q</div><div class="fq-t">以前SEO業者に頼んで効果がなかった。今回は違いますか？</div><div class="fq-tog">+</div></div>
+        <div class="faq-a">従来SEOは「Googleのランキングに入る」ための施策でした。GEO対策は「ChatGPTが回答する時に推薦する」まったく異なる目的の施策です。SEOで効果がなかった方でも、GEO対策では全く別の結果になるケースが多いです。まず無料診断で現状を数値でお見せします。</div>
+      </div>
+      <div class="faq" onclick="toggleFaq(this)">
+        <div class="faq-q"><div class="fq-q">Q</div><div class="fq-t">支払い方法・タイミングを教えてください</div><div class="fq-tog">+</div></div>
+        <div class="faq-a">HP制作プランは着手金50%・納品時50%の2回払いです。銀行振込・請求書払い対応。月次伴走プランは月末締め翌月払い、縛りなしでいつでも解約できます。GEO診断パックは診断結果確認後のお支払いです。</div>
+      </div>
+      <div class="faq" onclick="toggleFaq(this)">
+        <div class="faq-q"><div class="fq-q">Q</div><div class="fq-t">遠方でも対応できますか？</div><div class="fq-tog">+</div></div>
+        <div class="faq-a">はい、全国対応しています。打合せはZoom・Google Meetでのオンライン面談が基本です。現地訪問は基本不要ですが、ご要望があれば別途対応可能です（交通費実費）。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CONTACT FORM ═══════════ -->
+<section class="cta-sec" id="contact">
+  <div class="cta-bg-lines"></div>
+  <div class="cta-bg-glow"></div>
+  <div class="wrap">
+    <div class="cta-in">
+      <div class="cta-left">
+        <h2>まず、無料AI診断から<br>始めてみませんか？</h2>
+        <p>「今のHPがAIにどう見えているか」を診断するだけでも十分です。3日以内にレポートをお届けします。その後、やるかどうかはゆっくりご判断ください。</p>
+        <div class="cta-pts">
+          <div class="cta-pt"><span class="cta-pt-ok">✓</span>診断後に断っても一切問題ありません</div>
+          <div class="cta-pt"><span class="cta-pt-ok">✓</span>強引な営業は行いません</div>
+          <div class="cta-pt"><span class="cta-pt-ok">✓</span>3日以内にレポート送付</div>
+          <div class="cta-pt"><span class="cta-pt-ok">✓</span>全国オンライン対応</div>
+        </div>
+      </div>
+      <div>
+        <div class="form-card">
+          <div class="fc-title">無料相談・AI診断のご依頼</div>
+          <div class="fc-sub">送信後24時間以内にご連絡します</div>
+          <div class="urgency"><div class="urg-dot"></div>ローンチ特別価格：残り3社限定。枠が埋まり次第、通常価格に移行します</div>
+          <form id="cForm" onsubmit="doSubmit(event)">
+            <div class="frow">
+              <div class="fg"><label>お名前 *</label><input type="text" name="name" placeholder="田中 太郎" required></div>
+              <div class="fg"><label>店名・会社名 *</label><input type="text" name="co" placeholder="○○工務店 / ○○食堂" required></div>
+            </div>
+            <div class="frow">
+              <div class="fg"><label>メールアドレス *</label><input type="email" name="email" placeholder="example@mail.com" required></div>
+              <div class="fg"><label>電話番号</label><input type="tel" name="tel" placeholder="090-0000-0000"></div>
+            </div>
+            <div class="fg">
+              <label>業種 *</label>
+              <select name="ind" required>
+                <option value="">選択してください</option>
+                <option>工務店・建設・リフォーム</option>
+                <option>飲食店・レストラン・居酒屋</option>
+                <option>その他</option>
+              </select>
+            </div>
+            <div class="fg"><label>現在のホームページURL（あれば）</label><input type="url" name="url" placeholder="https://example.com"></div>
+            <div class="fg"><label>お問い合わせ・お悩み</label><textarea name="msg" placeholder="「AIに出てこない」「HPをリニューアルしたい」など、何でもお気軽にどうぞ"></textarea></div>
+            <button type="submit" class="btn btn-orange btn-full btn-lg">👉 無料AI診断を申し込む</button>
+            <p class="f-note">完全無料 · 強引な営業なし · 断ってもOK</p>
+          </form>
+          <div class="form-success" id="fSuccess">
+            <div style="font-size:48px;margin-bottom:14px">🎉</div>
+            <div style="font-family:var(--ff-serif);font-size:22px;font-weight:900;color:var(--green);margin-bottom:8px">送信完了しました！</div>
+            <p style="font-size:15px;color:var(--muted)">24時間以内にメールにてご連絡します。<br>まず無料AI診断レポートをお届けします。</p>
+            <p style="margin-top:10px;font-size:13px;color:var(--muted)">直接連絡：<a href="mailto:hpadviser11@gmail.com" style="color:var(--blue)">hpadviser11@gmail.com</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-brand">
+        <h3>HP × GEO コンサルタント<br>のべさん</h3>
+        <p>工務店・飲食店専門のAI検索対応HP制作とGEO最適化。全国オンライン対応。</p>
+        <a href="mailto:hpadviser11@gmail.com" class="footer-mail">✉ hpadviser11@gmail.com</a>
+      </div>
+      <div class="footer-col">
+        <h4>サービス</h4>
+        <ul>
+          <li><a href="service.html#plans">GEO診断パック</a></li>
+          <li><a href="service.html#plans">HP制作 + GEO対策セット</a></li>
+          <li><a href="service.html#plans">月次GEO管理（伴走）</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>情報</h4>
+        <ul>
+          <li><a href="service.html#target">対象業種</a></li>
+          <li><a href="service.html#geo">GEOとは？</a></li>
+          <li><a href="about.html#process">ご依頼の流れ</a></li>
+          <li><a href="contact.html#faq">よくある質問</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 のべさん HP × GEOコンサルタント. All rights reserved.</span>
+      <a href="mailto:hpadviser11@gmail.com">hpadviser11@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<script src="transition.js"></script>
+</body>
+</html>

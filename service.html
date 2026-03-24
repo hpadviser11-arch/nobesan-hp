@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>サービス・料金プラン | のべさん GEO × HP コンサルタント</title>
+<meta name="description" content="工務店・飲食店向けGEO対策サービスの詳細と料金プラン。GEO診断パック30,000円〜。HP制作+GEO対策セット148,000円（3社限定）。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=Noto+Sans+JP:wght@400;500;700;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="t-overlay"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header" id="sh">
+  <div class="wrap">
+    <div class="header-in">
+      <a href="index.html" class="logo">HP × GEO <span class="logo-chip">AI対応</span></a>
+      <nav class="nav">
+        <a href="service.html" class="active">サービス・料金</a>
+        <a href="about.html">実績・担当者</a>
+        <a href="contact.html">FAQ</a>
+        <a href="contact.html" class="nav-cta">無料AI診断</a>
+      </nav>
+      <button class="ham" onclick="toggleNav()" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════ PAGE HERO ═══════════ -->
+<div class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb">
+      <a href="index.html">TOP</a> <span>›</span> サービス・料金
+    </div>
+    <h1>サービス・料金プラン</h1>
+    <p>工務店・飲食店に特化したGEO対策の具体的な内容と、ローンチ特別価格をご案内します。</p>
+  </div>
+</div>
+
+<!-- ═══════════ PROBLEM / TARGET ═══════════ -->
+<section class="sec sec--alt" id="target">
+  <div class="wrap">
+    <div class="label">Target Industries</div>
+    <h2 class="h2">業種別の課題と<span class="text-blue">解決アプローチ</span></h2>
+    <p class="lead" style="margin-top:16px">業種によって「AIに推薦される条件」は全く異なります。2業種に絞ることで、より深い実装品質を実現します。</p>
+
+    <div class="problem-grid">
+      <!-- 工務店 -->
+      <div class="prob-card fade">
+        <div class="prob-head">
+          <div class="prob-tag blue">🏗 工務店・建設・リフォーム業</div>
+          <div class="h3">見積もり前の調査フェーズで<br>脱落しています</div>
+          <p class="lead" style="font-size:14px;margin-top:8px">「外壁塗装 〇〇市 おすすめ」でChatGPTに相談した瞬間、AI非対応HPは候補に入りません。</p>
+        </div>
+        <div class="prob-body">
+          <ul class="pain-list">
+            <li><span class="pl-x">✕</span>「〇〇市 外壁塗装 費用」でChatGPTに推薦されない</li>
+            <li><span class="pl-x">✕</span>施工事例はあるが、AIが読み取れる構造になっていない</li>
+            <li><span class="pl-x">✕</span>「対応エリア・保証・認定資格」がAIに伝わらない</li>
+            <li><span class="pl-x">✕</span>Googleマップの口コミが少なく、信頼スコアが低い</li>
+          </ul>
+          <ul class="sol-list" style="margin-top:18px">
+            <li><span class="sl-ok">✓</span>HomeAndConstructionBusiness Schema完全実装</li>
+            <li><span class="sl-ok">✓</span>施工事例をAI可読フォーマットに再設計</li>
+            <li><span class="sl-ok">✓</span>費用・エリア・資格をFAQ化→AI推薦率UP</li>
+          </ul>
+          <div class="prob-roi blue">
+            📈 工事1件のLTVは80〜300万円。AI検索で月1件増えるだけで<strong>年間数百万円</strong>のインパクト
+          </div>
+        </div>
+      </div>
+
+      <!-- 飲食店 -->
+      <div class="prob-card fade">
+        <div class="prob-head">
+          <div class="prob-tag orn">🍽 飲食店・レストラン・居酒屋</div>
+          <div class="h3">食べログ依存から脱却する<br>次の集客チャンネルへ</div>
+          <p class="lead" style="font-size:14px;margin-top:8px">「〇〇駅 個室 居酒屋」「近くのおすすめランチ」——AIに聞いて決める消費者が急増しています。</p>
+        </div>
+        <div class="prob-body">
+          <ul class="pain-list">
+            <li><span class="pl-x">✕</span>「〇〇駅 個室 宴会 おすすめ」でAIに推薦されない</li>
+            <li><span class="pl-x">✕</span>メニュー・コース料金がAIに正確に伝わらない</li>
+            <li><span class="pl-x">✕</span>Googleビジネスプロフィールの写真・情報が古い</li>
+            <li><span class="pl-x">✕</span>食べログ・ホットペッパー頼みで自社HPが機能していない</li>
+          </ul>
+          <ul class="sol-list" style="margin-top:18px">
+            <li><span class="sl-ok">✓</span>Restaurant / FoodEstablishment Schema実装</li>
+            <li><span class="sl-ok">✓</span>「個室あり・コース3500円〜・予約方法」FAQ化</li>
+            <li><span class="sl-ok">✓</span>GBP完全整備：写真・営業時間・メニュー最新化</li>
+          </ul>
+          <div class="prob-roi orn">
+            📈 来客1組 × 4名 × 3,500円 × 月2回 = 年間33.6万円のLTV。月10〜30組の新規獲得を目指す
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ GEO EXPLAINER ═══════════ -->
+<section class="sec" id="geo">
+  <div class="wrap">
+    <div class="label">What is GEO</div>
+    <h2 class="h2">GEO（AI検索最適化）とは<br><span class="text-blue">従来SEOとの決定的な違い</span></h2>
+    <p class="lead" style="margin-top:16px">SEOはGoogleのクローラー向けでした。GEOはChatGPT・Perplexity・Geminiに<strong>「この会社を推薦すべきだ」</strong>と判断させる、まったく新しい専門技術です。</p>
+
+    <div class="geo-split">
+      <div class="geo-side bad">
+        <div class="geo-side-label">✕ 従来のSEO対応HP（現状の大多数）</div>
+        <div class="geo-line"><span style="color:var(--red)">✕</span>&ensp;Googleキーワード対策のみ、AI検索は無視</div>
+        <div class="geo-line"><span style="color:var(--red)">✕</span>&ensp;構造化データ（Schema.org）未実装</div>
+        <div class="geo-line"><span style="color:var(--red)">✕</span>&ensp;AIが読み取れない古いHTML構造</div>
+        <div class="geo-line"><span style="color:var(--red)">✕</span>&ensp;FAQ・Q&Aページが存在しない</div>
+        <div class="geo-line"><span style="color:var(--red)">✕</span>&ensp;Googleマップとのデータ連携なし</div>
+        <div class="geo-line"><span style="color:var(--red)">✕</span>&ensp;「納品で終わり」更新なし</div>
+      </div>
+      <div class="geo-divider"><span class="geo-divider-vs">VS</span></div>
+      <div class="geo-side good">
+        <div class="geo-side-label">✓ GEO対応HP（AI最適化済み）</div>
+        <div class="geo-line"><span style="color:var(--green)">✓</span>&ensp;ChatGPT・Perplexity・Gemini向けに最適化</div>
+        <div class="geo-line"><span style="color:var(--green)">✓</span>&ensp;業種専用Schema.org完全実装</div>
+        <div class="geo-line"><span style="color:var(--green)">✓</span>&ensp;AIが正確に読み取れる構造設計</div>
+        <div class="geo-line"><span style="color:var(--green)">✓</span>&ensp;業種特化FAQ 20問以上</div>
+        <div class="geo-line"><span style="color:var(--green)">✓</span>&ensp;GBP完全連携・月次更新</div>
+        <div class="geo-line"><span style="color:var(--green)">✓</span>&ensp;月次AIスコアレポートで継続改善</div>
+      </div>
+    </div>
+
+    <div class="timeline-row">
+      <div class="tl fade">
+        <div class="tl-n">1</div>
+        <div class="tl-t">Schema.org実装</div>
+        <div class="tl-d">業種専用の構造化データをHP全ページに実装</div>
+        <span class="tl-time">2〜4週間で反映</span>
+      </div>
+      <div class="tl fade">
+        <div class="tl-n">2</div>
+        <div class="tl-t">GBP完全整備</div>
+        <div class="tl-d">Googleマップ情報・写真・口コミ対応を最適化</div>
+        <span class="tl-time">1〜2週間で反映</span>
+      </div>
+      <div class="tl fade">
+        <div class="tl-n">3</div>
+        <div class="tl-t">FAQ・コンテンツ設計</div>
+        <div class="tl-d">AIが参照しやすい質問回答を業種別に設計</div>
+        <span class="tl-time">即日〜数週間</span>
+      </div>
+      <div class="tl fade">
+        <div class="tl-n">4</div>
+        <div class="tl-t">月次スコア管理</div>
+        <div class="tl-d">毎月AIで検索確認・レポート送付・継続改善</div>
+        <span class="tl-time">毎月継続</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ SERVICE DETAIL TABS ═══════════ -->
+<section class="sec sec--alt" id="service-detail">
+  <div class="wrap">
+    <div class="label center" style="justify-content:center">Service Details</div>
+    <h2 class="h2 center">業種別サービス内容</h2>
+    <p class="lead center" style="margin-top:14px">工務店・飲食店それぞれに特化した具体的な施策を実施します。</p>
+
+    <div class="svc-tabs" id="svcTabs">
+      <button class="svc-tab-btn active" onclick="switchTab('kouji')" id="tab-kouji">
+        🏗 工務店・建設・リフォーム
+      </button>
+      <button class="svc-tab-btn orn" onclick="switchTab('food')" id="tab-food">
+        🍽 飲食店・レストラン・居酒屋
+      </button>
+    </div>
+
+    <div style="border:1px solid var(--rule);border-top:none;border-radius:0 0 var(--r-lg) var(--r-lg);overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,.06)">
+
+      <!-- 工務店パネル -->
+      <div class="svc-panel active" id="panel-kouji">
+        <div class="svc-panel-inner">
+          <div class="svc-col">
+            <div class="svc-col-title blue">🔨 HP制作・初期GEO実装（制作時一括対応）</div>
+            <div class="svc-item">
+              <span class="svc-item-icon">📐</span>
+              <div class="svc-item-body">
+                <strong>HomeAndConstructionBusiness Schema完全実装</strong>
+                <span>工種（外壁塗装・水回り・内装・新築・リノベ）ごとに構造化データを設定。AIが「どんな工事ができる業者か」を正確に読み取れる状態に</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">🏠</span>
+              <div class="svc-item-body">
+                <strong>施工実績ページ（AI可読フォーマット）</strong>
+                <span>工事種別・施工面積・費用帯・工期・使用材料・ビフォーアフター写真をSchema構造で記述。「実績30件以上の業者」としてAIに認識させる</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">💰</span>
+              <div class="svc-item-body">
+                <strong>費用目安ページ（価格範囲の構造化）</strong>
+                <span>「外壁塗装30坪：35〜55万円」「水回りリフォーム：50〜80万円」などの価格帯をAI可読形式で掲載</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">📍</span>
+              <div class="svc-item-body">
+                <strong>対応エリアページ</strong>
+                <span>市区町村単位で対応エリアを明記・Schema実装。「〇〇市 リフォーム」でのAI推薦率を向上</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">❓</span>
+              <div class="svc-item-body">
+                <strong>業種特化FAQ（25問以上）</strong>
+                <span>「外壁塗装の耐用年数は？」「工事中は在宅が必要？」「保証期間は何年？」など、AIが参照しやすい形式で設計</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">🛡</span>
+              <div class="svc-item-body">
+                <strong>資格・認定情報の構造化</strong>
+                <span>一級建築士・塗装技能士・リフォーム事業者登録などをSchema実装。「信頼できる業者」としてAIに評価させる</span>
+              </div>
+            </div>
+          </div>
+          <div class="svc-col">
+            <div class="svc-col-title blue">📅 月次GEO管理（伴走）の具体的作業</div>
+            <div class="svc-item">
+              <span class="svc-item-icon">📊</span>
+              <div class="svc-item-body">
+                <strong>AIスコア計測・月次レポート</strong>
+                <span>「〇〇市 外壁塗装 おすすめ」「〇〇市 水回りリフォーム 評判」などを毎月ChatGPT・Perplexityで計測。競合との順位変動を報告</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">🏗</span>
+              <div class="svc-item-body">
+                <strong>施工事例1件追加（毎月）</strong>
+                <span>新規完工案件の写真・概要をAI可読フォーマットで追加。「実績が継続して増えている業者」としてAIに評価される</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">📌</span>
+              <div class="svc-item-body">
+                <strong>GBP投稿・写真更新（月2回）</strong>
+                <span>「春の外壁塗装キャンペーン」「雨漏り点検のすすめ」など季節に合わせたGBP投稿で最新情報を維持</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">⭐</span>
+              <div class="svc-item-body">
+                <strong>口コミ返信サポート</strong>
+                <span>Googleマップの口コミに対してSEO・GEO効果のある返信文を作成。口コミ数・評価がAI推薦スコアに影響</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">📝</span>
+              <div class="svc-item-body">
+                <strong>AI向けコンテンツ追加（月1本）</strong>
+                <span>「〇〇市の外壁塗装相場2026年版」「屋根塗装のタイミングを見極める方法」などAI検索に引っかかりやすいコンテンツを追加</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">🔍</span>
+              <div class="svc-item-body">
+                <strong>競合モニタリング</strong>
+                <span>近隣競合工務店のGEO対策状況を毎月確認。競合が対策を始めた場合、先手を打つ施策を提案</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 飲食店パネル -->
+      <div class="svc-panel" id="panel-food">
+        <div class="svc-panel-inner">
+          <div class="svc-col">
+            <div class="svc-col-title orange">🍳 HP制作・初期GEO実装（制作時一括対応）</div>
+            <div class="svc-item">
+              <span class="svc-item-icon">🍽</span>
+              <div class="svc-item-body">
+                <strong>Restaurant / FoodEstablishment Schema完全実装</strong>
+                <span>業態（居酒屋・レストラン・カフェ・ラーメン店等）に応じた構造化データを設定。「〇〇駅 個室あり 居酒屋」などのAI検索に対応</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">📋</span>
+              <div class="svc-item-body">
+                <strong>メニューページ（AI可読構造）</strong>
+                <span>料理名・価格・カロリー・アレルギー情報・カテゴリを構造化。「〇〇駅 コース料理 3000円台」などの価格検索に対応</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">🎉</span>
+              <div class="svc-item-body">
+                <strong>宴会・コースページ設計</strong>
+                <span>「2時間飲み放題付き4,000円コース」「貸切20名〜対応」など宴会ニーズに特化したページをSchema実装。法人宴会需要を獲得</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">🚪</span>
+              <div class="svc-item-body">
+                <strong>個室・設備ページ</strong>
+                <span>「個室あり（最大8名）」「カウンター席・テーブル席・座敷」「バリアフリー対応」などをSchema実装。条件付き検索に対応</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">❓</span>
+              <div class="svc-item-body">
+                <strong>飲食店特化FAQ（20問以上）</strong>
+                <span>「予約は必要ですか？」「アレルギー対応できますか？」「駐車場はありますか？」「子ども連れOKですか？」などをFAQSchema実装</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">📱</span>
+              <div class="svc-item-body">
+                <strong>予約動線の最適設計</strong>
+                <span>電話・ネット予約・食べログ・ホットペッパーへの導線をページ内に統合。「予約方法」がAIに明確に伝わる構造に</span>
+              </div>
+            </div>
+          </div>
+          <div class="svc-col">
+            <div class="svc-col-title orange">📅 月次GEO管理（伴走）の具体的作業</div>
+            <div class="svc-item">
+              <span class="svc-item-icon">📊</span>
+              <div class="svc-item-body">
+                <strong>AIスコア計測・月次レポート</strong>
+                <span>「〇〇駅 個室居酒屋」「近くのおすすめランチ 〇〇」など月次でChatGPT・Perplexityに計測。推薦回数と順位変動を報告</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">🌸</span>
+              <div class="svc-item-body">
+                <strong>季節メニュー追加（月1回）</strong>
+                <span>「春の新メニュー」「夏の冷製パスタ」などAI可読フォーマットでメニューページを更新。「季節ごとに情報が更新されている店」としてAIに評価</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">📸</span>
+              <div class="svc-item-body">
+                <strong>GBP写真・投稿更新（月2〜3回）</strong>
+                <span>新メニューの料理写真・内観・外観をGBPに追加。「忘年会2026」「バレンタインディナー」などのイベント投稿でタイムリーな集客</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">⭐</span>
+              <div class="svc-item-body">
+                <strong>口コミ返信サポート</strong>
+                <span>「お料理が美味しかった」「個室が使いやすかった」などの口コミにAI・SEO効果のある返信を作成。口コミの質・量がAI推薦に直結</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">🎊</span>
+              <div class="svc-item-body">
+                <strong>イベント・キャンペーンページ追加</strong>
+                <span>「忘年会プラン」「卒業祝いコース」などの季節イベントページをSchema実装。「法人宴会 〇〇駅」などの高単価需要を獲得</span>
+              </div>
+            </div>
+            <div class="svc-item">
+              <span class="svc-item-icon">🔍</span>
+              <div class="svc-item-body">
+                <strong>競合モニタリング</strong>
+                <span>近隣の競合店舗のGEO対策状況を毎月確認。「競合が個室ページを強化した」などの動きに先手を打つ施策を提案</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ PLANS ═══════════ -->
+<section class="sec" id="plans">
+  <div class="wrap">
+    <div class="label center" style="justify-content:center">Service &amp; Pricing</div>
+    <h2 class="h2 center">料金プラン</h2>
+    <p class="lead center" style="margin-top:14px">現在、実績構築のためローンチ特別価格で<strong>3社限定</strong>受付中。</p>
+
+    <div class="plan-grid">
+      <div class="plan fade">
+        <div class="plan-top">
+          <div class="plan-ico">🔍</div>
+          <div class="plan-name">GEO診断パック</div>
+          <div class="plan-for">既存HPをお持ちの工務店・飲食店向け</div>
+        </div>
+        <div class="plan-price-box">
+          <div class="plan-was">通常 80,000円</div>
+          <div class="plan-now">30,000<span class="plan-unit">円（税込）</span></div>
+          <div class="plan-limit">🚨 ローンチ特別価格</div>
+        </div>
+        <ul class="plan-feats">
+          <li><span class="pf-check">✓</span>AI検索露出スコア診断（ChatGPT・Perplexity・Gemini）</li>
+          <li><span class="pf-check">✓</span>競合上位3社との比較分析</li>
+          <li><span class="pf-check">✓</span>Schema.org実装状況チェック</li>
+          <li><span class="pf-check">✓</span>GBP（Googleビジネスプロフィール）診断</li>
+          <li><span class="pf-check">✓</span>月次損失の円換算レポート</li>
+          <li><span class="pf-check">✓</span>優先改善ロードマップ提示</li>
+        </ul>
+        <div class="plan-foot">
+          <a href="contact.html" class="btn btn-outline btn-full">診断から始める</a>
+        </div>
+      </div>
+
+      <div class="plan featured fade">
+        <div class="plan-ribbon">⭐ 最も選ばれているプラン</div>
+        <div class="plan-top">
+          <div class="plan-ico">💻</div>
+          <div class="plan-name">HP制作 + GEO対策セット</div>
+          <div class="plan-for">新規HP制作からAI最適化まで一気通貫</div>
+        </div>
+        <div class="plan-price-box">
+          <div class="plan-was">通常 350,000円</div>
+          <div class="plan-now">148,000<span class="plan-unit">円（税込）</span></div>
+          <div class="plan-limit">🚨 残り3社・ローンチ価格</div>
+        </div>
+        <ul class="plan-feats">
+          <li><span class="pf-check">✓</span>事前AI診断レポート（無料）</li>
+          <li><span class="pf-check">✓</span>HP新規制作（5〜8ページ）</li>
+          <li><span class="pf-check">✓</span>業種専用Schema.org完全実装</li>
+          <li><span class="pf-check">✓</span>業種特化FAQ 20問以上</li>
+          <li><span class="pf-check">✓</span>GBP代行設定・完全整備</li>
+          <li><span class="pf-check">✓</span>月次GEOスコアレポート 3ヶ月付属</li>
+          <li><span class="pf-check">✓</span>独自ドメイン・Vercelデプロイ設定</li>
+        </ul>
+        <div class="plan-foot">
+          <a href="contact.html" class="btn btn-blue btn-full">👉 このプランで相談する</a>
+        </div>
+      </div>
+
+      <div class="plan fade">
+        <div class="plan-top">
+          <div class="plan-ico">📈</div>
+          <div class="plan-name">月次GEO管理（伴走）</div>
+          <div class="plan-for">HP制作後の継続改善・競合対策</div>
+        </div>
+        <div class="plan-price-box">
+          <div class="plan-was">通常 50,000円/月</div>
+          <div class="plan-now">15,000<span class="plan-unit">円/月（税込）</span></div>
+          <div class="plan-limit">🚨 ローンチ特別価格</div>
+        </div>
+        <ul class="plan-feats">
+          <li><span class="pf-check">✓</span>月次AIスコア計測・レポート送付</li>
+          <li><span class="pf-check">✓</span>GBP投稿1本追加・写真更新</li>
+          <li><span class="pf-check">✓</span>AI向けコンテンツ1本追加</li>
+          <li><span class="pf-check">✓</span>競合動向チェック</li>
+          <li><span class="pf-check">✓</span>月1回のオンライン進捗報告</li>
+          <li><span class="pf-check">✓</span>いつでも解約可（縛りなし）</li>
+        </ul>
+        <div class="plan-foot">
+          <a href="contact.html" class="btn btn-outline btn-full">継続伴走を相談する</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="addon-wrap">
+      <div class="addon-h">単品オプション</div>
+      <div class="addon-g">
+        <div class="addon"><span class="addon-n">AI検索モニタリング</span><span class="addon-p">15,000<span class="au">円/月</span></span></div>
+        <div class="addon"><span class="addon-n">GBP運用代行</span><span class="addon-p">10,000<span class="au">円/月</span></span></div>
+        <div class="addon"><span class="addon-n">AI向けコンテンツ制作</span><span class="addon-p">15,000<span class="au">円/本</span></span></div>
+        <div class="addon"><span class="addon-n">LP制作</span><span class="addon-p">50,000<span class="au">円</span></span></div>
+        <div class="addon"><span class="addon-n">施工事例ページ制作</span><span class="addon-p">20,000<span class="au">円</span></span></div>
+        <div class="addon"><span class="addon-n">メニューページ最適化</span><span class="addon-p">20,000<span class="au">円</span></span></div>
+      </div>
+    </div>
+
+    <div class="cta-band" style="margin-top:64px">
+      <div>
+        <h3>まず無料AI診断から始めませんか？</h3>
+        <p>診断後に断っても一切問題ありません。3日以内にレポートをお届けします。</p>
+      </div>
+      <div class="cta-band-btns">
+        <a href="contact.html" class="btn btn-orange btn-lg">👉 無料AI診断を申し込む</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-in">
+      <div class="footer-brand">
+        <h3>HP × GEO コンサルタント<br>のべさん</h3>
+        <p>工務店・飲食店専門のAI検索対応HP制作とGEO最適化。全国オンライン対応。</p>
+        <a href="mailto:hpadviser11@gmail.com" class="footer-mail">✉ hpadviser11@gmail.com</a>
+      </div>
+      <div class="footer-col">
+        <h4>サービス</h4>
+        <ul>
+          <li><a href="service.html#plans">GEO診断パック</a></li>
+          <li><a href="service.html#plans">HP制作 + GEO対策セット</a></li>
+          <li><a href="service.html#plans">月次GEO管理（伴走）</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>情報</h4>
+        <ul>
+          <li><a href="service.html#target">対象業種</a></li>
+          <li><a href="service.html#geo">GEOとは？</a></li>
+          <li><a href="about.html#process">ご依頼の流れ</a></li>
+          <li><a href="contact.html#faq">よくある質問</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 のべさん HP × GEOコンサルタント. All rights reserved.</span>
+      <a href="mailto:hpadviser11@gmail.com">hpadviser11@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════ STICKY BAR ═══════════ -->
+<div class="sticky" id="sbar">
+  <div class="sticky-t">
+    <strong>ローンチ特別価格 残り3社限定</strong>
+    <span>HP制作 + GEO対策セット 148,000円（通常350,000円）</span>
+  </div>
+  <a href="contact.html" class="btn btn-orange" onclick="document.getElementById('sbar').classList.remove('on')">無料AI診断を申し込む</a>
+</div>
+
+<script src="transition.js"></script>
+</body>
+</html>
